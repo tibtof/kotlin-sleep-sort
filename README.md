@@ -41,7 +41,7 @@ gradle/
 
 ## Code style
 
-[ktlint](https://pinterest.github.io/ktlint/) runs as part of `./gradlew check`. To auto-fix violations:
+[ktlint](https://ktlint.github.io/ktlint/) runs as part of `./gradlew check`. To auto-fix violations:
 
 ```bash
 ./gradlew ktlintFormat
